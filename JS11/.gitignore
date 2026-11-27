@@ -1,0 +1,6 @@
+data/
+dataset/
+dataset.zip
+*.part
+*.h5
+*.keras
